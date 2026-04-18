@@ -1,0 +1,15 @@
+{
+    "name": "4K Upscaler",
+    "short_name": "4K Upscaler",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#4CAF50",
+    "icons": [
+        {
+            "src": "/static/icon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}
